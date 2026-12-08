@@ -3,8 +3,8 @@
 Ноутбуки:
 
 - [EDA: IQR, Z-score, MAD и KDE](../notebooks/01_EDA.ipynb)
-- [Baseline с Z-score и KDE для общей цели](../notebooks/03_baseline_without_anomaly.ipynb)
-- [Три XGBoost без аномалий](../notebooks/04_xgb_without_anomaly.ipynb)
+- [Baseline с Z-score и KDE для общей цели](../notebooks/anomaly/stat/03_baseline_without_anomaly.ipynb)
+- [Три XGBoost без аномалий](../notebooks/anomaly/stat/03_xgb_without_anomaly.ipynb)
 - [Baseline по типам обслуживания](../notebooks/02_baseline_separated.ipynb)
 
 ## Методы и решение
@@ -46,4 +46,55 @@
 
 Пороги на validation: полный train — 0.45 / 0.55 / 0.55; filtered train — 0.45 / 0.50 / 0.60 для Oil Change / Tire Rotation / Engine Overhaul соответственно. Результат говорит, что для этой схемы фильтрация не улучшила качество и немного ухудшила его. Поэтому найденные строки оставляем в обучающих данных.
 
-Ссылки: [EDA и статистические методы](../notebooks/01_EDA.ipynb), [baseline Logistic Regression с фильтрацией](../notebooks/03_baseline_without_anomaly.ipynb), [эксперимент с тремя XGBoost](../notebooks/04_xgb_without_anomaly.ipynb), [baseline моделей типов ремонта](../notebooks/02_baseline_separated.ipynb).
+Ссылки: [EDA и статистические методы](../notebooks/01_EDA.ipynb), [baseline Logistic Regression с фильтрацией](../notebooks/anomaly/stat/03_baseline_without_anomaly.ipynb), [эксперимент с тремя XGBoost](../notebooks/anomaly/stat/03_xgb_without_anomaly.ipynb), [baseline моделей типов ремонта](../notebooks/02_baseline_separated.ipynb).
+
+## ML-детекторы и ансамбль
+
+В основном EDA добавлены Isolation Forest, LOF и One-Class SVM, а также ансамбль по среднему процентильному рангу.
+Детекторы не используют целевые метки.
+Ссылки на ML эксперименты с удалением ансамблевых находок из train:
+
+- [Logistic Regression без ML-аномалий](../notebooks/anomaly/ml/03_baseline_without_ml_anomaly.ipynb)
+- [Три XGBoost без ML-аномалий](../notebooks/anomaly/ml/03_xgb_without_ml_anomaly.ipynb)
+- [Общий EDA с ML-детекторами](../notebooks/01_EDA.ipynb)
+
+В этих экспериментах ансамбль выделяет верхние 5% среднего ранга скоров.
+
+Каждый одиночный метод и ансамбль выделил 12 501 строку из 250 000 (ровно 5%, с округлением дискретного порога). 
+Это задано параметрами contamination/nu и правилом top 5%.
+Совпадение между одиночными детекторами: 
+Isolation Forest–LOF 0.229, 
+Isolation Forest–One-Class SVM 0.395, 
+LOF–One-Class SVM 0.333. 
+Ансамбль совпадает с Isolation Forest на 0.422, с LOF на 0.457, с One-Class SVM на 0.577.
+
+### Эксперимент 3: Logistic Regression без ML-аномалий
+
+В train (150 000 строк) ансамбль удалил 7 501 строку (5%). Validation/test оставлены без изменений. Test-метрики:
+
+| Вариант | ROC-AUC | AP | Precision | Recall | F1 | Accuracy | Balanced accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Полный train | 0.8815 | 0.9675 | 0.9987 | 0.7576 | 0.8616 | 0.8132 | 0.8772 |
+| Train без ML-ансамбля | 0.8809 | 0.9674 | 0.9984 | 0.7581 | 0.8618 | 0.8134 | 0.8771 |
+
+Изменения малы: ROC-AUC −0.00056, AP −0.00014, balanced accuracy −0.00018; recall вырос на 0.00042. Практического улучшения качества от удаления не видно.
+
+### Эксперимент 4: три XGBoost без ML-аномалий
+
+Для каждого варианта заново подбирали три порога на validation, затем один раз оценивали объединённое правило на test:
+
+| Вариант | Balanced accuracy | Precision | Recall | F1 | Accuracy |
+|---|---:|---:|---:|---:|---:|
+| Полный train | 0.879524 | 0.998296 | 0.763353 | 0.865158 | 0.817340 |
+| Train без ML-ансамбля | 0.878241 | 0.997344 | 0.763196 | 0.864700 | 0.816660 |
+| Изменение | −0.001283 | −0.000952 | −0.000156 | −0.000458 | −0.000680 |
+
+Test ROC-AUC/AP по типам также снизились после удаления:
+
+| Тип ремонта | ROC-AUC полный → filtered | AP полный → filtered |
+|---|---:|---:|
+| Oil Change | 0.710565 → 0.706861 | 0.555841 → 0.547438 |
+| Tire Rotation | 0.707029 → 0.700759 | 0.468422 → 0.458596 |
+| Engine Overhaul | 0.714196 → 0.705841 | 0.346161 → 0.335452 |
+
+ML-фильтрация не улучшила качество ни общей LR-модели, ни ансамбля трёх XGBoost; у XGBoost снижение выражено сильнее. Поэтому в этих baseline-экспериментах найденные строки оставляем в обучающей выборке. Это вывод о влиянии фильтрации на прогноз ТО, а не подтверждение правильности самих меток аномалий.
