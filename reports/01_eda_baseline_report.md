@@ -1,5 +1,7 @@
 # Отчет по этапу 2а: EDA и baseline
 
+> **Архив прежнего эксперимента.** Числа и трактовки ниже не описывают текущий baseline. Сейчас прогноз делаем до посещения СТО: Anomalies_Detected исключён как потенциальная утечка при предположении, что его считывают только во время диагностики. Сильная корреляция сама по себе утечку не доказывает. Failure_History, Brake_Condition и Battery_Status оставлены как доступные заранее. Maintenance_Cost и Predictive_Score исключены по решению команды. Актуальные расчёты: [EDA](../notebooks/01_EDA.ipynb), [baseline](../notebooks/02_baseline.ipynb), [модели типов ремонта](../notebooks/02_baseline_separated.ipynb). Anomalies_Detected не является эталонной разметкой статистических выбросов.
+
 Срок сдачи 29.11.2026. Ноутбуки: [`01_EDA.ipynb`](../notebooks/01_EDA.ipynb), [`02_baseline.ipynb`](../notebooks/02_baseline.ipynb). Предобработка в [`src/preprocessing.py`](../src/preprocessing.py).
 
 ## Данные

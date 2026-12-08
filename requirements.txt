@@ -9,6 +9,7 @@ seaborn==0.13.2
 # Machine learning
 scikit-learn==1.8.0
 xgboost==3.2.0
+optuna==5.1.0
 
 # Model interpretation
 shap==0.51.0
