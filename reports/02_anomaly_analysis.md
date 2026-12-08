@@ -3,8 +3,8 @@
 Ноутбуки:
 
 - [EDA: IQR, Z-score, MAD и KDE](../notebooks/01_EDA.ipynb)
-- [Baseline с Z-score и KDE для общей цели](../notebooks/03_baseline_without_anomaly.ipynb)
-- [Три XGBoost без аномалий](../notebooks/04_xgb_without_anomaly.ipynb)
+- [Baseline с Z-score и KDE для общей цели](../notebooks/anomaly/stat/03_baseline_without_anomaly.ipynb)
+- [Три XGBoost без аномалий](../notebooks/anomaly/stat/03_xgb_without_anomaly.ipynb)
 - [Baseline по типам обслуживания](../notebooks/02_baseline_separated.ipynb)
 
 ## Методы и решение
@@ -46,4 +46,4 @@
 
 Пороги на validation: полный train — 0.45 / 0.55 / 0.55; filtered train — 0.45 / 0.50 / 0.60 для Oil Change / Tire Rotation / Engine Overhaul соответственно. Результат говорит, что для этой схемы фильтрация не улучшила качество и немного ухудшила его. Поэтому найденные строки оставляем в обучающих данных.
 
-Ссылки: [EDA и статистические методы](../notebooks/01_EDA.ipynb), [baseline Logistic Regression с фильтрацией](../notebooks/03_baseline_without_anomaly.ipynb), [эксперимент с тремя XGBoost](../notebooks/04_xgb_without_anomaly.ipynb), [baseline моделей типов ремонта](../notebooks/02_baseline_separated.ipynb).
+Ссылки: [EDA и статистические методы](../notebooks/01_EDA.ipynb), [baseline Logistic Regression с фильтрацией](../notebooks/anomaly/stat/03_baseline_without_anomaly.ipynb), [эксперимент с тремя XGBoost](../notebooks/anomaly/stat/03_xgb_without_anomaly.ipynb), [baseline моделей типов ремонта](../notebooks/02_baseline_separated.ipynb).
