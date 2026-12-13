@@ -2,10 +2,10 @@
 
 Ноутбуки:
 
-- [EDA: IQR, Z-score, MAD и KDE](../notebooks/01_EDA.ipynb)
-- [Baseline с Z-score и KDE для общей цели](../notebooks/anomaly/stat/03_baseline_without_anomaly.ipynb)
-- [Три XGBoost без аномалий](../notebooks/anomaly/stat/03_xgb_without_anomaly.ipynb)
-- [Baseline по типам обслуживания](../notebooks/02_baseline_separated.ipynb)
+- [IQR, Z-score, MAD и KDE](../notebooks/02_anomaly_analysis/01_statistical_detection.ipynb)
+- [Baseline с Z-score и KDE для общей цели](../notebooks/03_hypotheses/03_logistic_without_stat_anomalies.ipynb)
+- [Три XGBoost без аномалий](../notebooks/03_hypotheses/04_xgboost_without_stat_anomalies.ipynb)
+- [Baseline по типам обслуживания](../notebooks/03_hypotheses/02_xgboost_repair_types.ipynb)
 
 ## Методы и решение
 
@@ -46,17 +46,17 @@
 
 Пороги на validation: полный train — 0.45 / 0.55 / 0.55; filtered train — 0.45 / 0.50 / 0.60 для Oil Change / Tire Rotation / Engine Overhaul соответственно. Результат говорит, что для этой схемы фильтрация не улучшила качество и немного ухудшила его. Поэтому найденные строки оставляем в обучающих данных.
 
-Ссылки: [EDA и статистические методы](../notebooks/01_EDA.ipynb), [baseline Logistic Regression с фильтрацией](../notebooks/anomaly/stat/03_baseline_without_anomaly.ipynb), [эксперимент с тремя XGBoost](../notebooks/anomaly/stat/03_xgb_without_anomaly.ipynb), [baseline моделей типов ремонта](../notebooks/02_baseline_separated.ipynb).
+Ссылки: [Статистические методы](../notebooks/02_anomaly_analysis/01_statistical_detection.ipynb), [baseline Logistic Regression с фильтрацией](../notebooks/03_hypotheses/03_logistic_without_stat_anomalies.ipynb), [эксперимент с тремя XGBoost](../notebooks/03_hypotheses/04_xgboost_without_stat_anomalies.ipynb), [baseline моделей типов ремонта](../notebooks/03_hypotheses/02_xgboost_repair_types.ipynb).
 
 ## ML-детекторы и ансамбль
 
-В основном EDA добавлены Isolation Forest, LOF и One-Class SVM, а также ансамбль по среднему процентильному рангу.
+В отдельный ноутбук ML-анализа вынесены Isolation Forest, LOF и One-Class SVM, а также ансамбль по среднему процентильному рангу.
 Детекторы не используют целевые метки.
 Ссылки на ML эксперименты с удалением ансамблевых находок из train:
 
-- [Logistic Regression без ML-аномалий](../notebooks/anomaly/ml/03_baseline_without_ml_anomaly.ipynb)
-- [Три XGBoost без ML-аномалий](../notebooks/anomaly/ml/03_xgb_without_ml_anomaly.ipynb)
-- [Общий EDA с ML-детекторами](../notebooks/01_EDA.ipynb)
+- [Logistic Regression без ML-аномалий](../notebooks/03_hypotheses/05_logistic_without_ml_anomalies.ipynb)
+- [Три XGBoost без ML-аномалий](../notebooks/03_hypotheses/06_xgboost_without_ml_anomalies.ipynb)
+- [ML-детекторы и разметка](../notebooks/02_anomaly_analysis/02_ml_detection.ipynb)
 
 В этих экспериментах ансамбль выделяет верхние 5% среднего ранга скоров.
 

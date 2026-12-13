@@ -1,0 +1,17 @@
+{
+  "full": {
+    "Oil Change": 0.45,
+    "Tire Rotation": 0.55,
+    "Engine Overhaul": 0.55
+  },
+  "stat": {
+    "Oil Change": 0.45,
+    "Tire Rotation": 0.5,
+    "Engine Overhaul": 0.6000000000000001
+  },
+  "ml": {
+    "Oil Change": 0.45,
+    "Tire Rotation": 0.5,
+    "Engine Overhaul": 0.55
+  }
+}
