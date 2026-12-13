@@ -62,6 +62,9 @@ vehicle-maintenance-prediction/
 │   ├── raw/                 # Исходные данные
 │   └── processed/           # Подготовленные данные
 ├── notebooks/
+│   ├── 01_EDA.ipynb
+│   ├── 02_anomaly_analysis/ # Поиск и разметка аномалий
+│   └── 03_hypotheses/       # Отдельные эксперименты с моделями
 ├── src/
 ├── reports/
 ├── presentation/
@@ -134,3 +137,7 @@ bash scripts/setup.sh
 
 По итогам проекта планируется получить:
 ...
+
+## Навигация по исследованию
+
+[Порядок чтения ноутбуков](notebooks/README.md) · [Каталог экспериментов](notebooks/03_hypotheses/README.md) · [Общий отчёт](reports/00_experiment_summary.md).

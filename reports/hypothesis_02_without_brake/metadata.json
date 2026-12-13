@@ -1,0 +1,35 @@
+{
+  "data": "revised_logistics_dataset_V2.csv",
+  "sha256": "f18834ad0dbd052ca953e95b9aeadce714d0ac86c409c9b615c07a9713e3773b",
+  "python": "3.14.7",
+  "sklearn": "1.8.0",
+  "numpy": "2.4.3",
+  "pandas": "3.0.1",
+  "seed": 42,
+  "split": [
+    150000,
+    50000,
+    50000
+  ],
+  "features": [
+    "Year_of_Manufacture",
+    "Usage_Hours",
+    "Load_Capacity",
+    "Actual_Load",
+    "Tire_Pressure",
+    "Fuel_Consumption",
+    "Vibration_Levels",
+    "Oil_Quality",
+    "Failure_History",
+    "Battery_Status",
+    "days_since_maintenance",
+    "vehicle_age",
+    "overload_ratio",
+    "Make_and_Model",
+    "Vehicle_Type",
+    "Route_Info",
+    "Weather_Conditions",
+    "Road_Conditions",
+    "Brake_Condition"
+  ]
+}

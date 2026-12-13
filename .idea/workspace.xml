@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7c4f5461-5eb0-41fb-a838-e67617174b8f" name="Changes" comment="VMP-20: МЛ анализ аномалий">
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notebooks/01_EDA.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/notebooks/01_EDA.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notebooks/02_baseline.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/notebooks/02_baseline_separated.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/notebooks/anomaly/ml/03_baseline_without_ml_anomaly.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/notebooks/anomaly/ml/03_xgb_without_ml_anomaly.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/notebooks/anomaly/stat/03_baseline_without_anomaly.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/notebooks/anomaly/stat/03_xgb_without_anomaly.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/01_eda_baseline_report.md" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_eda_baseline_report.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/02_anomaly_analysis.md" beforeDir="false" afterPath="$PROJECT_DIR$/reports/02_anomaly_analysis.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;krivonosovti&quot;
+  }
+}</component>
+  <component name="GithubProjectSettings">
+    <option name="branchProtectionPatterns">
+      <list>
+        <option value="feat\/VMP-.*" />
+        <option value="master" />
+      </list>
+    </option>
+  </component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:krivonosovti/vehicle-maintenance-prediction.git&quot;,
+    &quot;accountId&quot;: &quot;eed7fc15-d3ff-4b27-ba88-2d2af75d1233&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000000269" />
+      <entry key="MS500" value="1.0019315838213945" />
+      <entry key="S2" value="1.2104045329194264" />
+      <entry key="S5" value="1.5919048627658854" />
+      <entry key="S10" value="1.9710312255247726" />
+      <entry key="S30" value="2.6354005031430687" />
+      <entry key="S60" value="3.106198638718157" />
+      <entry key="M2" value="3.6229881397073873" />
+      <entry key="M5" value="4.252070366186853" />
+      <entry key="M10" value="4.5850055034219945" />
+      <entry key="M15" value="4.851262512409914" />
+      <entry key="M30" value="9.16003909219375" />
+      <entry key="H1" value="37.81898928301932" />
+      <entry key="H2" value="122.30871020515099" />
+      <entry key="H4" value="256.8931584988393" />
+      <entry key="D1" value="524.7515203849046" />
+      <entry key="W1" value="598.5656413341136" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="1.6898325372441116E-264" />
+      <entry key="S30" value="1.8861017938505833E-88" />
+      <entry key="S60" value="1.9420916084804623E-44" />
+      <entry key="M2" value="2.0012926385947463E-22" />
+      <entry key="M5" value="3.74839706801184E-9" />
+      <entry key="M10" value="1.1395539744102077E-4" />
+      <entry key="M15" value="0.0036669285232728806" />
+      <entry key="M30" value="0.12230618506814797" />
+      <entry key="H1" value="0.7648478130548413" />
+      <entry key="H2" value="2.1051278536533546" />
+      <entry key="H4" value="3.709176759970385" />
+      <entry key="D1" value="6.259696613762755" />
+      <entry key="W1" value="6.887999608004925" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9460576467256213" />
+      <entry key="MS500" value="0.9908811966028435" />
+      <entry key="S2" value="1.2070537542404167" />
+      <entry key="S5" value="1.5901560422039547" />
+      <entry key="S10" value="1.9699713215473968" />
+      <entry key="S30" value="2.6349367299390147" />
+      <entry key="S60" value="3.105920844012531" />
+      <entry key="M2" value="3.622821134071212" />
+      <entry key="M5" value="4.251988965160536" />
+      <entry key="M10" value="4.585074151817849" />
+      <entry key="M15" value="4.85488576107945" />
+      <entry key="M30" value="9.282139463285244" />
+      <entry key="H1" value="38.58321819011994" />
+      <entry key="H2" value="124.41284648435305" />
+      <entry key="H4" value="260.60129966179585" />
+      <entry key="D1" value="531.0108621812594" />
+      <entry key="W1" value="605.4535830040836" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NARkLKPvZGA9ebL661ehRbAayQ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showScratchesAndConsoles" value="false" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "feat/information-feature-selection",
+    "git.auto.fetch.suggestion.counter": "2",
+    "last_opened_file_path": "/Users/krivonosovti/!project/CU/vehicle-maintenance-prediction/notebooks/anomaly/ml",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/notebooks/anomaly/ml" />
+      <recent name="$PROJECT_DIR$/notebooks" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/notebooks/anomaly/stat" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <module name="vehicle-maintenance-prediction" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docs" factoryName="Docutils task">
+      <module name="vehicle-maintenance-prediction" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="docutils_input_file" value="" />
+      <option name="docutils_output_file" value="" />
+      <option name="docutils_params" value="" />
+      <option name="docutils_task" value="" />
+      <option name="docutils_open_in_browser" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docs" factoryName="Sphinx task">
+      <module name="vehicle-maintenance-prediction" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="docutils_input_file" value="" />
+      <option name="docutils_output_file" value="" />
+      <option name="docutils_params" value="" />
+      <option name="docutils_task" value="" />
+      <option name="docutils_open_in_browser" value="false" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7c4f5461-5eb0-41fb-a838-e67617174b8f" name="Changes" comment="" />
+      <created>1796688026835</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796688026835</updated>
+    </task>
+    <task id="LOCAL-00001" summary="VMP-10: Мои тщетные попытки улучшить бейзлайн &#10;&#10;Пробовал искать вероятность конкретного из 3ех видов дефекта, потом засуну все в метамодель, где подобрал пороги.&#10;Итог + 0,001 &#10;Спасибо за работу, я в окно">
+      <option name="closed" value="true" />
+      <created>1796689350089</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796689350089</updated>
+    </task>
+    <task id="LOCAL-00002" summary="VMP-10: Получен бейзлайн Balanced accuracy 0.771">
+      <option name="closed" value="true" />
+      <created>1796747976772</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796747976772</updated>
+    </task>
+    <task id="LOCAL-00003" summary="VMP-10: temp">
+      <option name="closed" value="true" />
+      <created>1796751429639</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796751429639</updated>
+    </task>
+    <task id="LOCAL-00004" summary="VMP-10: Переделала бейзлайн, проверит гипотезу, что будет если искать вероятность каждой поломки, а потом закинуть в метамодель. &#10;&#10;Провел статистический анализ аномалий.">
+      <option name="closed" value="true" />
+      <created>1796752086674</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796752086674</updated>
+    </task>
+    <task id="LOCAL-00005" summary="VMP-10: Добавил отчет">
+      <option name="closed" value="true" />
+      <created>1796754488785</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796754488785</updated>
+    </task>
+    <task id="LOCAL-00006" summary="VMP-20: МЛ анализ аномалий">
+      <option name="closed" value="true" />
+      <created>1796757297582</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796757297582</updated>
+    </task>
+    <task id="LOCAL-00007" summary="VMP-20: МЛ анализ аномалий">
+      <option name="closed" value="true" />
+      <created>1796764642434</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796764642434</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="VMP-10: Мои тщетные попытки улучшить бейзлайн &#10;&#10;Пробовал искать вероятность конкретного из 3ех видов дефекта, потом засуну все в метамодель, где подобрал пороги.&#10;Итог + 0,001 &#10;Спасибо за работу, я в окно" />
+    <MESSAGE value="VMP-10: Получен бейзлайн Balanced accuracy 0.771" />
+    <MESSAGE value="VMP-10: temp" />
+    <MESSAGE value="VMP-10: Переделала бейзлайн, проверит гипотезу, что будет если искать вероятность каждой поломки, а потом закинуть в метамодель. &#10;&#10;Провел статистический анализ аномалий." />
+    <MESSAGE value="VMP-19: Переделала бейзлайн, проверит гипотезу, что будет если искать вероятность каждой поломки, а потом закинуть в метамодель.&#10;&#10;Провел статистический анализ аномалий." />
+    <MESSAGE value="VMP-10: Добавил отчет" />
+    <MESSAGE value="VMP-20: МЛ анализ аномалий" />
+    <option name="LAST_COMMIT_MESSAGE" value="VMP-20: МЛ анализ аномалий" />
+  </component>
+</project>
