@@ -1,0 +1,888 @@
+{
+ "versions": {
+  "sklearn": "1.8.0",
+  "shap": "0.51.0",
+  "numpy": "2.4.3",
+  "pandas": "3.0.1",
+  "sha256": "f18834ad0dbd052ca953e95b9aeadce714d0ac86c409c9b615c07a9713e3773b"
+ },
+ "eda": {
+  "shape": [
+   250000,
+   30
+  ],
+  "missing": 0,
+  "target_mean": 0.767648,
+  "target_counts": {
+   "0": 58088,
+   "1": 191912
+  },
+  "engine_temperature_nunique": 1,
+  "battery_status_share45": 0.30822,
+  "battery_status_top": {
+   "45.0": 210965,
+   "50.0": 28277,
+   "46.0": 2888
+  },
+  "rate_by_brake": {
+   "Fair": {
+    "n": 50166,
+    "rate": 0.66563
+   },
+   "Good": {
+    "n": 124827,
+    "rate": 0.66903
+   },
+   "Poor": {
+    "n": 75007,
+    "rate": 1.0
+   }
+  },
+  "rate_by_failure": {
+   "0": {
+    "n": 150203,
+    "rate": 0.61327
+   },
+   "1": {
+    "n": 99797,
+    "rate": 1.0
+   }
+  },
+  "rate_range": {
+   "Make_and_Model": [
+    0.762333,
+    0.770988
+   ],
+   "Vehicle_Type": [
+    0.767131,
+    0.768286
+   ],
+   "Route_Info": [
+    0.765923,
+    0.772165
+   ],
+   "Weather_Conditions": [
+    0.746428,
+    0.771266
+   ],
+   "Road_Conditions": [
+    0.765985,
+    0.769328
+   ]
+  },
+  "noise_slice": {
+   "share": 0.420348,
+   "n": 105087,
+   "target_mean": 0.447239,
+   "cv5_roc_auc_histgb": 0.618649,
+   "folds": [
+    0.619041,
+    0.617662,
+    0.625146,
+    0.614146,
+    0.617252
+   ],
+   "cv5_roc_auc_histgb_by_vehicle": 0.499831
+  }
+ },
+ "models": {
+  "split": [
+   150000,
+   50000,
+   50000
+  ],
+  "n_features": 19,
+  "train_target_mean": 0.767653,
+  "dummy": {
+   "validation": {
+    "ROC_AUC": 0.5,
+    "AP": 0.76764,
+    "precision": 0.76764,
+    "recall": 1.0,
+    "F1": 0.868548,
+    "accuracy": 0.76764,
+    "balanced_accuracy": 0.5,
+    "errors": 11618,
+    "FN": 0,
+    "FP": 11618
+   },
+   "test": {
+    "ROC_AUC": 0.5,
+    "AP": 0.76764,
+    "precision": 0.76764,
+    "recall": 1.0,
+    "F1": 0.868548,
+    "accuracy": 0.76764,
+    "balanced_accuracy": 0.5,
+    "errors": 11618,
+    "FN": 0,
+    "FP": 11618
+   }
+  },
+  "lr": {
+   "validation": {
+    "ROC_AUC": 0.880262,
+    "AP": 0.967185,
+    "precision": 0.999347,
+    "recall": 0.75749,
+    "F1": 0.861771,
+    "accuracy": 0.81346,
+    "balanced_accuracy": 0.877928,
+    "errors": 9327,
+    "FN": 9308,
+    "FP": 19
+   },
+   "test": {
+    "ROC_AUC": 0.881464,
+    "AP": 0.967508,
+    "precision": 0.998729,
+    "recall": 0.757647,
+    "F1": 0.861642,
+    "accuracy": 0.81322,
+    "balanced_accuracy": 0.877231,
+    "errors": 9339,
+    "FN": 9302,
+    "FP": 37
+   }
+  },
+  "histgb": {
+   "validation": {
+    "ROC_AUC": 0.903004,
+    "AP": 0.973184,
+    "precision": 0.986446,
+    "recall": 0.777448,
+    "F1": 0.869565,
+    "accuracy": 0.82096,
+    "balanced_accuracy": 0.871079,
+    "errors": 8952,
+    "FN": 8542,
+    "FP": 410
+   },
+   "test": {
+    "ROC_AUC": 0.901546,
+    "AP": 0.972774,
+    "precision": 0.984223,
+    "recall": 0.778516,
+    "F1": 0.869367,
+    "accuracy": 0.8204,
+    "balanced_accuracy": 0.868643,
+    "errors": 8980,
+    "FN": 8501,
+    "FP": 479
+   }
+  },
+  "histgb_tuned": {
+   "validation": {
+    "ROC_AUC": 0.918941,
+    "AP": 0.977407,
+    "precision": 0.98644,
+    "recall": 0.788469,
+    "F1": 0.876414,
+    "accuracy": 0.8293,
+    "balanced_accuracy": 0.876331,
+    "errors": 8535,
+    "FN": 8119,
+    "FP": 416
+   },
+   "test": {
+    "ROC_AUC": 0.914825,
+    "AP": 0.976281,
+    "precision": 0.984667,
+    "recall": 0.788052,
+    "F1": 0.875456,
+    "accuracy": 0.82788,
+    "balanced_accuracy": 0.873756,
+    "errors": 8606,
+    "FN": 8135,
+    "FP": 471
+   }
+  },
+  "lr_no_brake": {
+   "validation": {
+    "ROC_AUC": 0.767768,
+    "AP": 0.930169,
+    "precision": 0.76764,
+    "recall": 1.0,
+    "F1": 0.868548,
+    "accuracy": 0.76764,
+    "balanced_accuracy": 0.5,
+    "errors": 11618,
+    "FN": 0,
+    "FP": 11618
+   },
+   "test": {
+    "ROC_AUC": 0.764181,
+    "AP": 0.928893,
+    "precision": 0.767655,
+    "recall": 1.0,
+    "F1": 0.868558,
+    "accuracy": 0.76766,
+    "balanced_accuracy": 0.500043,
+    "errors": 11617,
+    "FN": 0,
+    "FP": 11617
+   }
+  },
+  "histgb_tuned_no_brake": {
+   "validation": {
+    "ROC_AUC": 0.831614,
+    "AP": 0.948916,
+    "precision": 0.770292,
+    "recall": 0.99914,
+    "F1": 0.869917,
+    "accuracy": 0.77062,
+    "balanced_accuracy": 0.507403,
+    "errors": 11469,
+    "FN": 33,
+    "FP": 11436
+   },
+   "test": {
+    "ROC_AUC": 0.827198,
+    "AP": 0.947292,
+    "precision": 0.770237,
+    "recall": 0.999088,
+    "F1": 0.869862,
+    "accuracy": 0.77052,
+    "balanced_accuracy": 0.507248,
+    "errors": 11474,
+    "FN": 35,
+    "FP": 11439
+   }
+  },
+  "rf_gini_no_brake": {
+   "validation": {
+    "ROC_AUC": 0.851747,
+    "AP": 0.954772,
+    "precision": 0.76764,
+    "recall": 1.0,
+    "F1": 0.868548,
+    "accuracy": 0.76764,
+    "balanced_accuracy": 0.5,
+    "errors": 11618,
+    "FN": 0,
+    "FP": 11618
+   },
+   "test": {
+    "ROC_AUC": 0.847816,
+    "AP": 0.953586,
+    "precision": 0.767655,
+    "recall": 1.0,
+    "F1": 0.868558,
+    "accuracy": 0.76766,
+    "balanced_accuracy": 0.500043,
+    "errors": 11617,
+    "FN": 0,
+    "FP": 11617
+   }
+  },
+  "rf_entropy_no_brake": {
+   "validation": {
+    "ROC_AUC": 0.845871,
+    "AP": 0.953078,
+    "precision": 0.76764,
+    "recall": 1.0,
+    "F1": 0.868548,
+    "accuracy": 0.76764,
+    "balanced_accuracy": 0.5,
+    "errors": 11618,
+    "FN": 0,
+    "FP": 11618
+   },
+   "test": {
+    "ROC_AUC": 0.842238,
+    "AP": 0.952031,
+    "precision": 0.767655,
+    "recall": 1.0,
+    "F1": 0.868558,
+    "accuracy": 0.76766,
+    "balanced_accuracy": 0.500043,
+    "errors": 11617,
+    "FN": 0,
+    "FP": 11617
+   }
+  },
+  "lr_no_key": {
+   "validation": {
+    "ROC_AUC": 0.509256,
+    "AP": 0.773806,
+    "precision": 0.767635,
+    "recall": 0.999974,
+    "F1": 0.868535,
+    "accuracy": 0.76762,
+    "balanced_accuracy": 0.499987,
+    "errors": 11619,
+    "FN": 1,
+    "FP": 11618
+   },
+   "test": {
+    "ROC_AUC": 0.509665,
+    "AP": 0.772487,
+    "precision": 0.767651,
+    "recall": 0.999974,
+    "F1": 0.868545,
+    "accuracy": 0.76764,
+    "balanced_accuracy": 0.50003,
+    "errors": 11618,
+    "FN": 1,
+    "FP": 11617
+   }
+  },
+  "histgb_tuned_no_key": {
+   "validation": {
+    "ROC_AUC": 0.620346,
+    "AP": 0.833853,
+    "precision": 0.767692,
+    "recall": 0.999948,
+    "F1": 0.868562,
+    "accuracy": 0.76768,
+    "balanced_accuracy": 0.500146,
+    "errors": 11616,
+    "FN": 2,
+    "FP": 11614
+   },
+   "test": {
+    "ROC_AUC": 0.616568,
+    "AP": 0.832545,
+    "precision": 0.767701,
+    "recall": 1.0,
+    "F1": 0.868587,
+    "accuracy": 0.76772,
+    "balanced_accuracy": 0.500172,
+    "errors": 11614,
+    "FN": 0,
+    "FP": 11614
+   }
+  }
+ },
+ "shap": {
+  "histgb_tuned": {
+   "mean_abs_share": {
+    "Failure_History": 0.553615,
+    "Brake_Condition": 0.425571,
+    "Usage_Hours": 0.002031,
+    "Make_and_Model": 0.002004,
+    "Load_Capacity": 0.001667,
+    "Vibration_Levels": 0.001654,
+    "days_since_maintenance": 0.001637,
+    "Oil_Quality": 0.001587,
+    "overload_ratio": 0.001568,
+    "Fuel_Consumption": 0.001506,
+    "Tire_Pressure": 0.001303,
+    "Vehicle_Type": 0.00107,
+    "Actual_Load": 0.001049,
+    "Year_of_Manufacture": 0.001011,
+    "Weather_Conditions": 0.000855,
+    "Battery_Status": 0.0007,
+    "Route_Info": 0.000459,
+    "Road_Conditions": 0.000406,
+    "vehicle_age": 0.000307
+   },
+   "mean_abs_total": 5.530255,
+   "failure_history": {
+    "0": -2.531243,
+    "1": 3.882484
+   },
+   "brake_condition": {
+    "Fair": -1.67803,
+    "Good": -1.662622,
+    "Poor": 3.955924
+   }
+  },
+  "lr": {
+   "mean_abs_share": {
+    "Failure_History": 0.356318,
+    "Brake_Condition": 0.330738,
+    "Vehicle_Type": 0.081283,
+    "Road_Conditions": 0.07267,
+    "Route_Info": 0.068931,
+    "Make_and_Model": 0.051853,
+    "Weather_Conditions": 0.030283,
+    "Usage_Hours": 0.001071,
+    "Tire_Pressure": 0.001066,
+    "days_since_maintenance": 0.000849,
+    "Actual_Load": 0.000828,
+    "Oil_Quality": 0.000654,
+    "Load_Capacity": 0.000626,
+    "vehicle_age": 0.00062,
+    "Year_of_Manufacture": 0.00062,
+    "Battery_Status": 0.000573,
+    "Fuel_Consumption": 0.000503,
+    "Vibration_Levels": 0.00049,
+    "overload_ratio": 2.4e-05
+   },
+   "mean_abs_total": 12.901859,
+   "failure_history": {
+    "0": -3.61465,
+    "1": 6.15214
+   },
+   "brake_condition": {
+    "Fair": -2.454072,
+    "Good": -2.458326,
+    "Poor": 5.733116
+   }
+  }
+ },
+ "errors": {
+  "confusion": {
+   "TN": 11147,
+   "FP": 471,
+   "FN": 8135,
+   "TP": 30247
+  },
+  "thresholds": {
+   "validation": {
+    "0.3": {
+     "ROC_AUC": 0.918941,
+     "AP": 0.977407,
+     "precision": 0.768185,
+     "recall": 0.99987,
+     "F1": 0.868848,
+     "accuracy": 0.76828,
+     "balanced_accuracy": 0.501527,
+     "errors": 11586,
+     "FN": 5,
+     "FP": 11581
+    },
+    "0.4": {
+     "ROC_AUC": 0.918941,
+     "AP": 0.977407,
+     "precision": 0.785527,
+     "recall": 0.992418,
+     "F1": 0.876935,
+     "accuracy": 0.78618,
+     "balanced_accuracy": 0.548628,
+     "errors": 10691,
+     "FN": 291,
+     "FP": 10400
+    },
+    "0.45": {
+     "ROC_AUC": 0.918941,
+     "AP": 0.977407,
+     "precision": 0.899822,
+     "recall": 0.893961,
+     "F1": 0.896882,
+     "accuracy": 0.8422,
+     "balanced_accuracy": 0.78258,
+     "errors": 7890,
+     "FN": 4070,
+     "FP": 3820
+    },
+    "0.5": {
+     "ROC_AUC": 0.918941,
+     "AP": 0.977407,
+     "precision": 0.98644,
+     "recall": 0.788469,
+     "F1": 0.876414,
+     "accuracy": 0.8293,
+     "balanced_accuracy": 0.876331,
+     "errors": 8535,
+     "FN": 8119,
+     "FP": 416
+    }
+   },
+   "test": {
+    "0.3": {
+     "ROC_AUC": 0.914825,
+     "AP": 0.976281,
+     "precision": 0.768318,
+     "recall": 0.999922,
+     "F1": 0.868952,
+     "accuracy": 0.76848,
+     "balanced_accuracy": 0.501898,
+     "errors": 11576,
+     "FN": 3,
+     "FP": 11573
+    },
+    "0.4": {
+     "ROC_AUC": 0.914825,
+     "AP": 0.976281,
+     "precision": 0.785402,
+     "recall": 0.992731,
+     "F1": 0.876979,
+     "accuracy": 0.7862,
+     "balanced_accuracy": 0.548311,
+     "errors": 10690,
+     "FN": 279,
+     "FP": 10411
+    },
+    "0.45": {
+     "ROC_AUC": 0.914825,
+     "AP": 0.976281,
+     "precision": 0.893986,
+     "recall": 0.892007,
+     "F1": 0.892995,
+     "accuracy": 0.8359,
+     "balanced_accuracy": 0.771274,
+     "errors": 8205,
+     "FN": 4145,
+     "FP": 4060
+    },
+    "0.5": {
+     "ROC_AUC": 0.914825,
+     "AP": 0.976281,
+     "precision": 0.984667,
+     "recall": 0.788052,
+     "F1": 0.875456,
+     "accuracy": 0.82788,
+     "balanced_accuracy": 0.873756,
+     "errors": 8606,
+     "FN": 8135,
+     "FP": 471
+    }
+   }
+  },
+  "slices": {
+   "by_failure": {
+    "0": {
+     "n": 30082,
+     "error_rate": 0.286085,
+     "share_of_errors": 1.0
+    },
+    "1": {
+     "n": 19918,
+     "error_rate": 0.0,
+     "share_of_errors": 0.0
+    }
+   },
+   "by_brake": {
+    "Fair": {
+     "n": 10068,
+     "error_rate": 0.245133,
+     "share_of_errors": 0.286777
+    },
+    "Good": {
+     "n": 24806,
+     "error_rate": 0.24744,
+     "share_of_errors": 0.713223
+    },
+    "Poor": {
+     "n": 15126,
+     "error_rate": 0.0,
+     "share_of_errors": 0.0
+    }
+   },
+   "cross": {
+    "0|Fair": {
+     "n": 6044,
+     "error_rate": 0.408339,
+     "share_of_errors": 0.286777
+    },
+    "0|Good": {
+     "n": 14901,
+     "error_rate": 0.411919,
+     "share_of_errors": 0.713223
+    },
+    "0|Poor": {
+     "n": 9137,
+     "error_rate": 0.0,
+     "share_of_errors": 0.0
+    },
+    "1|Fair": {
+     "n": 4024,
+     "error_rate": 0.0,
+     "share_of_errors": 0.0
+    },
+    "1|Good": {
+     "n": 9905,
+     "error_rate": 0.0,
+     "share_of_errors": 0.0
+    },
+    "1|Poor": {
+     "n": 5989,
+     "error_rate": 0.0,
+     "share_of_errors": 0.0
+    }
+   },
+   "fn_share_of_errors": 0.945271,
+   "fn_by_failure": {
+    "0": 1.0,
+    "1": 0.0
+   }
+  }
+ },
+ "duplicates": {
+  "groups": 92000,
+  "singletons": 16499,
+  "rows_in_repeat_groups": 233501,
+  "share_in_repeat_groups": 0.934004,
+  "max_group_size": 11,
+  "size_counts": {
+   "1": 16499,
+   "2": 28327,
+   "3": 24393,
+   "4": 14019,
+   "5": 5967,
+   "6": 2019,
+   "7": 610,
+   "8": 130,
+   "9": 28,
+   "10": 7,
+   "11": 1
+  },
+  "within_group_distance": {
+   "max": 0.092172,
+   "median": 0.031401
+  },
+  "same_key_other_vehicle_distance": {
+   "rows": 17001,
+   "nearest_min": 0.29571,
+   "nearest_median": 3.55476
+  },
+  "random_pair_distance": {
+   "median": 3.661753,
+   "p01": 1.158607
+  },
+  "valid_with_copy_in_train": 0.7782,
+  "test_with_copy_in_train": 0.77894,
+  "test_without_copies": {
+   "n": 6166,
+   "histgb_tuned": 0.875288,
+   "lr": 0.877944
+  },
+  "cv5": {
+   "lr|random": {
+    "mean": 0.879148,
+    "std": 0.001664,
+    "folds": [
+     0.876923,
+     0.878681,
+     0.88137,
+     0.878037,
+     0.880729
+    ]
+   },
+   "histgb_tuned|random": {
+    "mean": 0.916264,
+    "std": 0.002544,
+    "folds": [
+     0.914221,
+     0.913503,
+     0.917823,
+     0.915348,
+     0.920424
+    ]
+   },
+   "lr_no_key|random": {
+    "mean": 0.508994,
+    "std": 0.003509,
+    "folds": [
+     0.505257,
+     0.509698,
+     0.510154,
+     0.51462,
+     0.50524
+    ]
+   },
+   "histgb_tuned_no_key|random": {
+    "mean": 0.618992,
+    "std": 0.004019,
+    "folds": [
+     0.618022,
+     0.612533,
+     0.622691,
+     0.617902,
+     0.623813
+    ]
+   },
+   "lr|group": {
+    "mean": 0.876968,
+    "std": 0.001092,
+    "folds": [
+     0.876794,
+     0.877968,
+     0.877015,
+     0.878039,
+     0.875024
+    ]
+   },
+   "histgb_tuned|group": {
+    "mean": 0.876935,
+    "std": 0.000754,
+    "folds": [
+     0.875921,
+     0.877766,
+     0.877135,
+     0.876191,
+     0.877663
+    ]
+   },
+   "lr_no_key|group": {
+    "mean": 0.500873,
+    "std": 0.003254,
+    "folds": [
+     0.503568,
+     0.504748,
+     0.495481,
+     0.500953,
+     0.499612
+    ]
+   },
+   "histgb_tuned_no_key|group": {
+    "mean": 0.502685,
+    "std": 0.00277,
+    "folds": [
+     0.503024,
+     0.507063,
+     0.502174,
+     0.502813,
+     0.498348
+    ]
+   }
+  }
+ },
+ "cost": {
+  "thresholds": [
+   "0.2",
+   "0.25",
+   "0.3",
+   "0.35",
+   "0.4",
+   "0.45",
+   "0.5",
+   "0.55",
+   "0.6"
+  ],
+  "validation": {
+   "FN": [
+    0,
+    1,
+    5,
+    28,
+    291,
+    4070,
+    8119,
+    8965,
+    9176
+   ],
+   "FP": [
+    11617,
+    11612,
+    11581,
+    11390,
+    10400,
+    3820,
+    416,
+    104,
+    57
+   ],
+   "errors": [
+    11617,
+    11613,
+    11586,
+    11418,
+    10691,
+    7890,
+    8535,
+    9069,
+    9233
+   ],
+   "cost_miss_5": [
+    11617,
+    11617,
+    11606,
+    11530,
+    11855,
+    24170,
+    41011,
+    44929,
+    45937
+   ],
+   "best_threshold_miss_5": 0.35,
+   "cost_miss_10": [
+    11617,
+    11622,
+    11631,
+    11670,
+    13310,
+    44520,
+    81606,
+    89754,
+    91817
+   ],
+   "best_threshold_miss_10": 0.2,
+   "cost_miss_20": [
+    11617,
+    11632,
+    11681,
+    11950,
+    16220,
+    85220,
+    162796,
+    179404,
+    183577
+   ],
+   "best_threshold_miss_20": 0.2
+  },
+  "test": {
+   "FN": [
+    0,
+    1,
+    3,
+    24,
+    279,
+    4145,
+    8135,
+    8947,
+    9160
+   ],
+   "FP": [
+    11618,
+    11610,
+    11573,
+    11389,
+    10411,
+    4060,
+    471,
+    119,
+    61
+   ],
+   "errors": [
+    11618,
+    11611,
+    11576,
+    11413,
+    10690,
+    8205,
+    8606,
+    9066,
+    9221
+   ],
+   "cost_miss_5": [
+    11618,
+    11615,
+    11588,
+    11509,
+    11806,
+    24785,
+    41146,
+    44854,
+    45861
+   ],
+   "best_threshold_miss_5": 0.35,
+   "cost_miss_10": [
+    11618,
+    11620,
+    11603,
+    11629,
+    13201,
+    45510,
+    81821,
+    89589,
+    91661
+   ],
+   "best_threshold_miss_10": 0.3,
+   "cost_miss_20": [
+    11618,
+    11630,
+    11633,
+    11869,
+    15991,
+    86960,
+    163171,
+    179059,
+    183261
+   ],
+   "best_threshold_miss_20": 0.2
+  }
+ }
+}
