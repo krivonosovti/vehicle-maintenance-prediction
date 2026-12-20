@@ -13,6 +13,7 @@ optuna==5.1.0
 
 # Model interpretation
 shap==0.51.0
+lime==0.2.0.1
 
 # Jupyter environment
 jupyterlab==4.5.6

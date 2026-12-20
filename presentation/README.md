@@ -7,6 +7,7 @@
 | `defense_slides.pptx` | 14 слайдов на выступление и 8 запасных (A-H) для вопросов. В заметках каждого слайда лежит текст речи |
 | `defense_speech.md` | Текст выступления на трех спикеров с отметками времени и шпаргалка ответов на вопросы |
 | `defense_slides_fallback.pptx` | Та же презентация без шаблона, на Arial |
+| `defense_slides.pdf` | Та же презентация в PDF, открывается в браузере прямо на GitHub |
 | `calc_slides.py` | Расчет чисел для слайдов: EDA, модели команды, SHAP, ошибки, цена ошибки, повторы машин |
 | `slides_metrics.json` | Результат расчета |
 | `fonts/` | Шрифт Inter и его лицензия (SIL OFL 1.1) |
@@ -35,11 +36,13 @@ bash scripts/setup.sh
 ```
 
 Откройте `notebooks/04_final_model.ipynb` и выберите ядро `Python (Vehicle Maintenance Prediction)`.
-Полный прогон занимает около минуты.
+Полный прогон занимает одну-две минуты.
+
+Ноутбук самодостаточный и запускается в Colab без репозитория:
+[открыть в Colab](https://colab.research.google.com/github/krivonosovti/vehicle-maintenance-prediction/blob/master/notebooks/04_final_model.ipynb).
 
 Ноутбук читает `revised_logistics_dataset_V2.csv` из `data/raw/`. Если файла нет, он скачает его с Kaggle
-через `kagglehub`, токен не нужен. `kagglehub` не входит в `requirements.txt`, поставьте его отдельно:
-`pip install kagglehub`.
+по публичной ссылке, токен не нужен.
 
 ## Числа для слайдов
 
